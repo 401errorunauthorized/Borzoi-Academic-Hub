@@ -4,7 +4,7 @@
 
 Borzoi Academic Hub is a personal attendance dashboard for college students. It does the percentage math for every subject, updates the moment you mark a class, tells you honestly how many classes you can still afford to miss, and picks up class cancellations and extra classes from the student group chats where they usually get lost.
 
-> Built for the AWS Strands Decider 2B hackathon.
+> Built for the BUiLDX hackathon.
 
 
 ---
@@ -105,8 +105,8 @@ Discord server ──► discord_bot ──► decider_service (FastAPI: classif
 **1. Clone**
 
 ```powershell
-git clone https://github.com/Shrinidhi-Vyairavi-NP/Borzoi-Academic-Hub-.git
-cd Borzoi-Academic-Hub-
+git clone https://github.com/401errorunauthorized/Borzoi-Academic-Hub.git
+cd Borzoi-Academic-Hub
 ```
 
 **2. Configure environment variables.** Create a `.env` file in the project root. Never commit it.
